@@ -1,0 +1,31 @@
+name: Compliance & SBOM
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  compliance:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check SPDX header & Python syntax
+        run: |
+          python -c "import pathlib, py_compile; p=pathlib.Path('main.py'); py_compile.compile(str(p), doraise=True); assert 'SPDX-License-Identifier: MIT' in p.read_text(encoding='utf-8')"
+      - name: Check pinned requirements
+        run: |
+          python -c "import pathlib; lines=[l.strip() for l in pathlib.Path('requirements.txt').read_text(encoding='utf-8').splitlines() if l.strip() and not l.strip().startswith('#')]; bad=[l for l in lines if '==' not in l]; assert not bad, bad"
+      - name: Generate CycloneDX 1.6 SBOM
+        run: |
+          pip install --quiet cyclonedx-bom
+          cyclonedx-py requirements requirements.txt --output-format JSON --spec-version 1.6 --output-file vpn-bot-sbom.cdx.json
+      - name: Upload SBOM artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: vpn-bot-sbom
+          path: vpn-bot-sbom.cdx.json
