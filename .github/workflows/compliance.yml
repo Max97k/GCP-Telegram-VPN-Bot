@@ -25,7 +25,7 @@ jobs:
           pip install --quiet cyclonedx-bom
           cyclonedx-py requirements requirements.txt --output-format JSON --spec-version 1.6 --output-file vpn-bot-sbom.cdx.json
       - name: Upload SBOM artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: vpn-bot-sbom
           path: vpn-bot-sbom.cdx.json
