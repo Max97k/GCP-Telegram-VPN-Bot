@@ -6,7 +6,7 @@ English | [繁體中文](README_zh.md)
 [![Google Cloud Platform](https://img.shields.io/badge/Google_Cloud-Serverless-4285F4?logo=google-cloud&logoColor=white)](https://cloud.google.com/)
 [![Telegram Bot API](https://img.shields.io/badge/Telegram-Bot_API-26A5E4?logo=telegram&logoColor=white)](https://core.telegram.org/bots/api)
 [![Protocol](https://img.shields.io/badge/VPN-WireGuard-88171A?logo=wireguard&logoColor=white)](https://www.wireguard.com/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: All Rights Reserved](https://img.shields.io/badge/License-All_Rights_Reserved-red.svg)](LICENSE)
 
 > A cost-optimized, fully serverless Telegram Bot that provisions disposable, high-performance VPN servers on Google Cloud Platform (GCP) on demand. Designed for personal digital privacy and ephemeral tunneling with zero idle hosting costs.
 
@@ -254,7 +254,7 @@ The bot supports deploying to any of the following Google Cloud zones with a sin
 ## Trademarks & License Notices
 
 ### Source Code License
-This project is open-source software licensed under the **[MIT License](LICENSE)**.
+Copyright (c) 2026 Max97k. **[All Rights Reserved](LICENSE)**.
 
 ### Trademark Attributions
 - **Google Cloud Platform®**, **GCP®**, and **Compute Engine™** are trademarks or registered trademarks of Google LLC.

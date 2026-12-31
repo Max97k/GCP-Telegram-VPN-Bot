@@ -6,7 +6,7 @@
 [![Google Cloud Platform](https://img.shields.io/badge/Google_Cloud-Serverless-4285F4?logo=google-cloud&logoColor=white)](https://cloud.google.com/)
 [![Telegram Bot API](https://img.shields.io/badge/Telegram-Bot_API-26A5E4?logo=telegram&logoColor=white)](https://core.telegram.org/bots/api)
 [![Protocol](https://img.shields.io/badge/VPN%20協定-WireGuard-88171A?logo=wireguard&logoColor=white)](https://www.wireguard.com/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![授權：All Rights Reserved](https://img.shields.io/badge/License-All_Rights_Reserved-red.svg)](LICENSE)
 
 > 一款追求極致成本優化與安全隱私的 Serverless（無伺服器）Telegram 機器人。使用者能隨時隨地透過對話視窗，在 Google Cloud Platform (GCP) 上按需秒級部署獨立、高效能且拋棄式的 WireGuard VPN 節點；連線結束後一鍵銷毀，平時零閒置託管費用。
 
@@ -254,7 +254,7 @@ curl -s "https://api.telegram.org/bot${BOT_TOKEN}/setWebhook?url=${FUNCTION_URL}
 ## 商標宣告與授權條款
 
 ### 軟體原始碼授權
-本專案依據 **[MIT License](LICENSE)** 條款進行開源釋出。
+Copyright (c) 2026 Max97k. 保留所有權利 (**[All Rights Reserved](LICENSE)**)。
 
 ### 商標與第三方宣告
 - **Google Cloud Platform®**、**GCP®** 與 **Compute Engine™** 均為 Google LLC 之商標或註冊商標。
